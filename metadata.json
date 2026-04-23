@@ -1,0 +1,13 @@
+{
+  "name": "Krishi-Mitra (कृषि-मित्र)",
+  "description": "AI-Powered Smart Farming Hub. Real-time NDVI satellite monitoring, weather-based irrigation advisors, voice guidance, and automated scheduling for sustainable agriculture.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "AI-Assisted Irrigation",
+    "Satellite NDVI Monitoring",
+    "Voice Assistant",
+    "Offline Mode"
+  ]
+}
